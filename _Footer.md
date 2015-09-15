@@ -1,1 +1,2 @@
-Copyright chenzheng128 [微博](http://weibo.com/2072547277/profile) 中国传媒大学 计算机与网络中心 2015
+Copyright chenzheng128 中国传媒大学 计算机与网络中心 2015  
+联系方式:  [微博: 陈征cuc](http://weibo.com/2072547277/profile)
