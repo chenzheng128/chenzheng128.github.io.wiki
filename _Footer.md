@@ -1,1 +1,1 @@
-Copyright @zhchen 2015
+Copyright chenzheng128 中国传媒大学 计算机与网络中心 2015
