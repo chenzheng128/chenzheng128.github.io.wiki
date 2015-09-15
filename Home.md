@@ -1,4 +1,6 @@
-欢迎访问 chenzheng128.github.io wiki!
+欢迎访问 chenzheng128.github.io wiki! [返回个人网站首页](http://chenzheng128.github.io/)
+
+这里会有一些文档与教程，帮助同学们在项目中学习 Python入门, 以及后续的两个研究方向: 1) 移动Web/应用/微信开发 2) 大数据分析
 
 python是一门简洁而又容易使用的语言. 它也特别被设计适合用于教学. 如果你使用过 PyTurtor (http://www.pythontutor.com/) 的程序执行可视化, 就会原来程序执行过程和数据可视化的效果非常方便, 对比传统教学方法(黑板/PPT) 中的程序可视化简直弱爆了 .
 
