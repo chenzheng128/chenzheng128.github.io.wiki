@@ -3,3 +3,6 @@
 python是一门简洁而又容易使用的语言. 它也特别被设计适合用于教学. 如果你使用过 PyTurtor (http://www.pythontutor.com/) 的程序执行可视化, 就会原来程序执行过程和数据可视化的效果非常方便, 对比传统教学方法(黑板/PPT) 中的程序可视化简直弱爆了 .
 
 由于python 2.7 库函数较为丰富, 所以我们的学习中会基于2.7版本进行. 主要参考教程为 [廖雪峰Python2.7](http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000/001374738150500472fd5785c194ebea336061163a8a974000). 廖雪峰的教程内容比较详细, 看不懂的或高级的部分可以暂时跳过. 但是每个部分应该都完成代码的运行和测试, 积累个人的 [弹药库]. 
+
+另外, 为了使用Python的强大扩展库, 后续会需要安装一些扩展库(Library), 例如作矩阵处理的Numpy等, 作交互式数据分析的 ipython notebook/pandas. 这些库安装在不同的平台上安装会困扰到大家. 因此我们推荐大家下载安装 [Anaconda Scientific Python Distribution] (https://store.continuum.io/cshop/anaconda/). 它是专门集成一组作科学计算/研究/教学的Python扩展安包, 只要装了它, 你除了拥有Python的运行环境外, 还拥有了一系列强大的扩展库. 
+
