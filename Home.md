@@ -6,3 +6,4 @@ python是一门简洁而又容易使用的语言. 它也特别被设计适合用
 
 另外, 为了使用Python的强大扩展库, 后续会需要安装一些扩展库(Library), 例如作矩阵处理的Numpy等, 作交互式数据分析的 ipython notebook/pandas. 这些库安装在不同的平台上安装会困扰到大家. 因此我们推荐大家下载安装 [Anaconda Scientific Python Distribution] (https://store.continuum.io/cshop/anaconda/). 它是专门集成一组作科学计算/研究/教学的Python扩展安包, 只要装了它, 你除了拥有Python的运行环境外, 还拥有了一系列强大的扩展库. 
 
+关于编辑器, 刚开始推荐使用 Sublime 或是 Notepad++, 或是任何一款记事本工具都可以, 学习阶段足够用了.  后期开始进入中型/大学项目时, 推荐使用 PyCharm. 
