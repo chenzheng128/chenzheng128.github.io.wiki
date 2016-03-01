@@ -5,7 +5,7 @@ Python是一门简洁而又容易使用的语言. 它也特别被设计适合用
 
 另外, 为了使用Python的强大扩展库, 后续会需要安装一些扩展库(Library), 例如作矩阵处理的Numpy等, 作交互式数据分析的 ipython notebook/pandas. 这些库安装在不同的平台上安装会困扰到大家. 因此我们推荐大家下载安装 [Anaconda Scientific Python Distribution] (https://store.continuum.io/cshop/anaconda/) (输入两遍邮件就可以免费下载). 它是专门集成一组作科学计算/研究/教学的Python扩展安包, 只要装了它, 你除了拥有Python的运行环境外, 还拥有了[超过300+个强大的扩展库](http://docs.continuum.io/anaconda/pkg-docs). 要知道这些库一个一个安装和编译的话绝对像噩梦一样, Anacoda这样的好东东实在是造福大众.
 
-关于编辑器, 刚开始推荐使用 Sublime 或是 Notepad++, 或是任何一款记事本工具都可以, 学习阶段足够用了.  
+关于编辑器, 刚开始推荐使用 Atom (_貌似Sublime项目已死_) 或是 Notepad++, 或是任何一款记事本工具都可以, 学习阶段足够用了.  
 
 后期的开发工具使用主要依据大家的研究方向, 
 * 如果是作数据交互式分析, 或[编程教学](http://blog.jobbole.com/50927/), [高数学习](http://nbviewer.ipython.org/github/chenzheng128/pythonNotebook/blob/master/lab_sympy.ipynb)与文档记录, 强烈推荐 ipython notebook
