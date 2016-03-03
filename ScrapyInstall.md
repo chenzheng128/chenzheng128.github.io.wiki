@@ -2,7 +2,7 @@ Scrapy是Python下的爬虫框架（区别于scapy，一个python的网络包程
 
 在unbuntu14.04（LTS）的安装步骤如下
 
-1.安装系统基础包
+1. 安装系统基础包
 ```
 apt-get install libxml2-dev libxslt1-dev python-dev python-lxml
 ```
