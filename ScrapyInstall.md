@@ -15,6 +15,19 @@ pip install w3lib twisted cssselect scrapy
 ```
 scrapy startproject tutorial
 ```
+会生成如下的目录结构
+```
+~/tutorial# tree
+.
+├── scrapy.cfg
+└── tutorial
+    ├── __init__.py
+    ├── items.py
+    ├── pipelines.py
+    ├── settings.py
+    └── spiders
+        └── __init__.py
+```
 
 参考：
 
