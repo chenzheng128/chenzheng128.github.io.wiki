@@ -27,6 +27,16 @@ scrapy startproject tutorial
     ├── settings.py
     └── spiders
         └── __init__.py
+
+这些文件主要是：
+
+scrapy.cfg: 项目配置文件
+tutorial/: 项目python模块, 之后您将在此加入代码
+tutorial/items.py: 项目items文件
+tutorial/pipelines.py: 项目管道文件
+tutorial/settings.py: 项目配置文件
+tutorial/spiders: 放置spider的目录
+
 ```
 
 参考：
