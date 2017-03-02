@@ -8,5 +8,5 @@ Python是一门简洁而又容易使用的语言. 它也特别被设计适合用
 关于编辑器, 刚开始推荐使用 Atom (_貌似Sublime项目已死_) 或是 Notepad++, 或是任何一款记事本工具都可以, 学习阶段足够用了.  
 
 后期的开发工具使用主要依据大家的研究方向, 
-* 如果是作数据交互式分析, 或[编程教学](http://blog.jobbole.com/50927/), [高数学习](http://nbviewer.ipython.org/github/chenzheng128/pythonNotebook/blob/master/lab_sympy.ipynb)与文档记录, 强烈推荐 ipython notebook
-* 移动web的中型/大型项目时, 推荐使用 PyCharm (Community版本不用注册；专业版可以用edu.cn信箱免费申请，很强大；Edu版本可以类似Codecademy方式学习ide环境编程 ). 
+* 中型/大型项目(SDN Ryu控制器, Django Web ...)： 推荐使用 PyCharm (Community版本不用注册；专业版可以用edu.cn信箱免费申请，很强大；Edu版本可以类似Codecademy方式学习ide环境编程 ). 
+* 数据交互式分析, 或[编程教学](http://blog.jobbole.com/50927/), [高数学习](http://nbviewer.ipython.org/github/chenzheng128/pythonNotebook/blob/master/lab_sympy.ipynb)与文档记录, 强烈推荐 ipython notebook
