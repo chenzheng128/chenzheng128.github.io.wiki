@@ -1,6 +1,6 @@
 -欢迎访问 chenzheng128.github.io 我的个人 wiki! 
  
--这里会有一些简单文档与教程，帮助同学们在项目中学习 [[Python入门| PythonStart]] , 以及后续的三个应用与研究方向: 1) SDN网络研究 （学硕）  2) 企业数据中心运维 （工硕）  3) 1) [[移动Web应用/微信/嵌入式/树莓兴趣小组| WebDesign]]（本科生）
+-这里会有一些简单文档与教程，帮助同学们在项目中学习 [[Python入门| PythonStart]] , 以及后续的三个应用与研究方向: 1) SDN网络研究 （学硕）  2) 企业数据中心运维 （工硕）  3) [[移动Web应用/微信/嵌入式/树莓兴趣小组| WebDesign]]（本科生）
 
 -更多内容更新计划不再使用wiki，而是发布到[我的简书](http://www.jianshu.com/users/01561725f2d1/latest_articles)上
 
